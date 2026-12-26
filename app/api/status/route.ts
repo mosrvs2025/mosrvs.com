@@ -6,7 +6,7 @@ const TARGETS: Record<string, string> = {
   aetheris: "https://aetheris.mosrvs.com",
   ultron: "https://ultron.mosrvs.com",
   portfolio: "https://www.mauricegarcia.com",
-  web: "https://ultimate-web-five.vercel.app",
+  web: "https://ultimate.mauricegarcia.com",
   realmbreak: "https://mr.mauricegarcia.com",
   lab: "https://www.mauricegarcia.com/products",
   studio: "https://www.youtube.com/@itstherealmoe",

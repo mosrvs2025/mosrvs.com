@@ -105,12 +105,12 @@ export const BAYS: Bay[] = [
     tag: "Browser tools that never upload",
     blurb:
       "Browser utilities that run entirely on your device, with zero uploads. Home of the Squeeze video compressor.",
-    host: "ultimate-web-five.vercel.app",
+    host: "ultimate.mauricegarcia.com",
     color: "#86ad6c",
     links: [
       {
         label: "Squeeze a video",
-        href: "https://ultimate-web-five.vercel.app",
+        href: "https://ultimate.mauricegarcia.com",
       },
     ],
     parts: ["Squeeze", "Local only", "Zero upload"],
