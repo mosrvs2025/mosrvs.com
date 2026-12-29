@@ -1,0 +1,39 @@
+{
+  "tag": "v3.91.0",
+  "highlights": [
+    "Alfie learns how your days usually go, and only speaks up when today is different. He needs a week or two first.",
+    "No alarm on a night you nearly always have one? He tells you, and sets up the usual time with one tap.",
+    "He also says when the battery is much lower than usual for the hour, or when the sound is still off and you usually have it on.",
+    "What you often ask him around this time of day is there to tap when you open his chat.",
+    "On your watch, that question waits next to him too. One tap and he answers."
+  ],
+  "history": [
+    {
+      "tag": "v3.90.0",
+      "summary": "Drive mode can watch that you stay awake. It's off until you turn it on, in Drive's settings."
+    },
+    {
+      "tag": "v3.89.0",
+      "summary": "A phone you don't use any more can be a living picture frame. Put it on its charger, pick some pictures, and tap Start."
+    },
+    {
+      "tag": "v3.88.0",
+      "summary": "I start talking sooner. While you are still speaking or typing, I already read what I need, so there is less waiting."
+    },
+    {
+      "tag": "v3.87.0",
+      "summary": "Your journal finds what you meant. Look for when my leg hurt, and there is the day you wrote that your knee was killing you."
+    },
+    {
+      "tag": "v3.86.0",
+      "summary": "Ask me about a day to come. Do I need to leave early tomorrow? I look at your calendar and the weather together, and tell you when you are free and whether it is wet when you have to go."
+    },
+    {
+      "tag": "v3.85.0",
+      "summary": "Ask me why. Why am I so tired? I walk back through your own days, like late shift, then short sleep, and tell you what probably led to it."
+    }
+  ],
+  "offline": "https://github.com/mosrvs2025/ultimate-android/releases/download/v3.91.0/Ultimate-3.91.0.apk",
+  "plus": "https://github.com/mosrvs2025/ultimate-android/releases/download/v3.91.0/Ultimate-Plus-3.91.0.apk",
+  "watch": "https://github.com/mosrvs2025/ultimate-android/releases/download/v3.91.0/Ultimate-Plus-Watch-3.91.0.apk"
+}

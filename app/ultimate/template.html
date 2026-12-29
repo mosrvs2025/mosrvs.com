@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#060812">
 <title>Ultimate for Android — Your phone, alive.</title>
-<meta name="description" content="Meet Alfie and explore Ultimate for Android. Record, edit, manage storage and save your parking spot. Download v3.55.0 for Android or Wear OS.">
+<meta name="description" content="Meet Alfie and explore Ultimate for Android. Record, edit, manage storage and save your parking spot. Download {{tag}} for Android or Wear OS.">
 <meta property="og:image" content="https://mosrvs.com/ultimate/v3/hero.webp">
 <style>
 *{box-sizing:border-box}
@@ -102,12 +102,8 @@ figcaption{font-weight:650;margin-top:20px;text-align:center}
 #watch p{color:#d9deef}
 #watch .label{color:#88fff0}
 #watch a{display:inline-block;margin-top:18px}
-#next .label,#next .tag{color:#c5adff}
-#next .tag{background:#8e7cff12;border-color:#8e7cff66}
-#next>h3{margin-top:28px}
 .release{margin-top:16px;border-radius:22px}
 .release h3{display:flex;gap:18px;align-items:center;padding:26px 32px;margin:0;font-size:clamp(19px,2vw,26px);line-height:1.25}
-.release .tag{flex:none;letter-spacing:normal;font-size:15px}
 .preview .icon{width:148px;float:left;margin:4px 16px 8px 0;border-radius:8px}
 .preview{display:grid;grid-template-columns:1.4fr 1fr;gap:6%;align-items:center;padding:0 32px 36px}
 .split>*,.preview>*,.editions>*{min-width:0}
@@ -159,8 +155,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
  .preview .icon{float:none;margin:0 0 12px}
  .preview{padding:0 20px 26px}
  .editions{gap:14px}
- #next .row{display:block}
- #next .row .tag{margin-bottom:10px}
  .history{margin-bottom:18px}
 }
 @media(max-width:520px){
@@ -195,7 +189,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
 </svg>
 <header id="top"><div class="wrap row">
 <a class="brand" href="#top"><svg aria-hidden="true"><use href="#alfie"/></svg>Ultimate</a>
-<nav id="nav" aria-label="Page sections"><a href="#new">What’s new</a><a href="#tour">Tour</a><a href="#watch">Watch</a><a href="#next">Coming next</a><a href="#get">Editions</a></nav>
+<nav id="nav" aria-label="Page sections"><a href="#new">What’s new</a><a href="#tour">Tour</a><a href="#watch">Watch</a><a href="#tools">More tools</a><a href="#get">Editions</a></nav>
 <a class="btn source" href="https://github.com/mosrvs2025/ultimate-android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.6 10.6 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.22 2.63.11 2.91a4.26 4.26 0 0 1 1.13 2.95c0 4.23-2.58 5.16-5.03 5.43.4.34.75 1 .75 2.04v3.02c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub ↗</a>
 <button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
@@ -204,11 +198,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
 <canvas id="stars" aria-hidden="true"></canvas>
 <div class="wrap">
 <div>
-<span class="tag">v3.55.0 · Released</span>
+<span class="tag">{{tag}} · Released</span>
 <h1>Your phone,<br><span>alive.</span></h1>
 <p class="lead">Meet Ultimate, an Android toolkit with a little companion called Alfie. Record, edit, drive and make your home screen your own.</p>
 <div class="actions">
-<a class="btn primary" href="https://github.com/mosrvs2025/ultimate-android/releases/download/v3.55.0/Ultimate-Plus-3.55.0.apk"><svg aria-hidden="true"><use href="#download"/></svg>Download Ultimate+</a>
+<a class="btn primary" href="{{plus}}"><svg aria-hidden="true"><use href="#download"/></svg>Download Ultimate+</a>
 <a class="btn" href="#tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 20 12 6 20Z"/></svg>Take a tour</a>
 </div>
 <p class="privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/></svg>No ads · No accounts · No analytics</p>
@@ -224,19 +218,15 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
 </div></section>
 <div class="wrap">
 <section id="new" class="panel split">
-<div><div class="label">What’s new in 3.55</div>
-<h2>A smarter dash cam.</h2>
-<div class="features">
-<p><svg viewBox="0 0 24 24"><path d="M3 19a10 10 0 1 1 18 0ZM12 14l5-6"/><circle cx="12" cy="14" r="1"/></svg><strong>Speed limits at a glance</strong>The dash cam reads signs and puts the limit beside your speed. It turns amber when you’re well over. It also spots stop signs and road markings like “Signal ahead.”</p>
-<p><svg viewBox="0 0 24 24"><path d="M8 3 2 21M16 3l6 18M12 4v3m0 4v3m0 4v3"/></svg><strong>Following your lane</strong>“Too close” warnings follow the lane lines around bends, so the car in the next lane doesn’t count.</p>
-<p><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0q0 4-8 12Z"/><circle cx="12" cy="10" r="3"/></svg><strong>“Parked?”</strong>Take the phone out of its holder or switch off the car. You have a few seconds to say no before Ultimate saves your spot, stops filming and shows your drive report. A red light or a queue won’t trigger it.</p>
-</div></div>
+<div><div class="label">Ultimate for Android</div>
+<h2>What’s new in {{tag}}</h2>
+<div class="features">{{highlights}}</div></div>
 <div class="devices">
 <img class="phone" loading="lazy" src="/ultimate/v3/dashcam-signs.webp" width="576" height="1350" alt="Dash cam with a 35 mph limit sign, lane lines and a Signal ahead warning">
 <img class="phone" loading="lazy" src="/ultimate/v3/dashcam-parked.webp" width="576" height="1350" alt="Parked after 12 minutes and 4.3 miles, with the spot saved">
 </div></section>
 <section id="tour">
-<div class="label">Inside Ultimate · v3.55.0</div>
+<div class="label">Inside Ultimate</div>
 <div class="row"><h2>Take a tour.</h2>
 <div class="controls"><button aria-label="Previous screenshot" aria-controls="shots" disabled><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button aria-label="Next screenshot" aria-controls="shots"><svg><use href="#arrow"/></svg></button></div></div>
 <div class="gallery" id="shots" tabindex="0" role="region" aria-label="Released features. Swipe or use the left and right arrow keys.">
@@ -251,40 +241,31 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
 </section>
 <section id="history" class="split">
 <div><div class="label">Release history</div><h2>Already on Android.</h2>
-<ol class="history">
-<li><b>3.54</b>One Record button for voice, video and screen.</li>
-<li><b>3.52</b>Goodnight Alfie.</li>
-<li><b>3.49</b>Lock backups with your password and restore them later.</li>
-<li><b>3.47</b>Keepsakes lets you save a moment.</li>
-<li><b>3.46</b>Chat offline with Alfie after adding your own chat file.</li>
-<li><b>3.45</b>Wave at Alfie with your watch hand.</li>
-<li><b>3.44</b>Studio video editor and live scan.</li>
-<li><b>3.38</b>The Alive look arrives with a globe of tools.</li>
-</ol></div>
+<ol class="history">{{history}}</ol>
+<a class="textlink" href="https://github.com/mosrvs2025/ultimate-android/releases">All releases on GitHub ↗</a></div>
 <div id="watch" class="panel sky">
 <img class="watch" loading="lazy" src="/ultimate/v3/watch-app.webp" width="454" height="454" alt="Ultimate+ on Wear OS with the Save this moment action">
 <div class="label">Wear OS · Released</div>
 <h2>Alfie on your wrist.</h2>
-<p>Wave at Alfie with your watch hand or save a Keepsake while your phone stays in your pocket. The companion app is available now. New watch faces are in progress.</p>
+<p>Wave at Alfie with your watch hand or save a Keepsake while your phone stays in your pocket. The companion app is available now.</p>
 <a class="textlink" href="#get">Get the watch app ↓</a>
 </div></section>
 <section class="alfie-band" aria-label="Meet Alfie">
 <h3>Meet Alfie.</h3>
 <img class="showcase" loading="lazy" src="/ultimate/v3/alfie-galaxy.webp" width="1600" height="900" alt="Alfie’s outfits, pool table, parked reminder and charging glow against the galaxy">
 </section>
-<section id="next">
-<div class="row"><h2>Coming next.</h2><span class="tag">In progress · Next up</span></div>
-<p>These previews aren’t included in v3.55.0.</p>
-<article class="release"><h3><span class="tag">3.56</span>Smart Screen Recording &amp; Alfie Watch</h3>
+<section id="tools">
+<h2>More tools to explore.</h2>
+<article class="release"><h3>Smart Screen Recording &amp; Alfie Watch</h3>
 <div class="preview">
-<div><p><strong>Show where you tap.</strong> Screen recordings will take up about a quarter of the space. A dot will follow your finger in Ultimate and a ring will mark presses in other apps. Neither will appear on keyboards, passwords or private pages.</p>
+<div><p><strong>Show where you tap.</strong> Screen recordings take up about a quarter of the space. A dot follows your finger in Ultimate and a ring marks presses in other apps. Neither appears on keyboards, passwords or private pages.</p>
 <p><strong>Draw while you talk.</strong> Circle a detail, point to it with an arrow or undo a stroke. The pen has four colours.</p>
 <p><strong>Five places around Alfie.</strong> Start with heart rate, battery, date and weather, next event and steps. Fill each spot with anything your watch offers.</p>
 <p><img class="icon" loading="lazy" src="/ultimate/v3/app-icon.webp" width="1000" height="420" alt="Alfie app icon variants"><strong>A new look.</strong> Alfie becomes the app icon and the You page brings your settings together on glass. One switch at the top of Edge gestures can take over from Samsung’s One Hand Operation+. Compare battery use before and since switching.</p></div>
 <div><div class="screens"><img loading="lazy" src="/ultimate/v3/record-pen.webp" width="576" height="1248" alt="Recording preview with a red circle, a yellow arrow and four pen colours"><img loading="lazy" src="/ultimate/v3/edge-gestures.webp" width="390" height="844" alt="Edge gestures preview with the main switch above the gesture settings"></div>
 <img class="wide" loading="lazy" src="/ultimate/v3/watch-faces.webp" width="1390" height="470" alt="Three watch face previews, including Alfie with five customisable slots"></div>
 </div></article>
-<article class="release"><h3><span class="tag">3.57</span>Living Galaxy Home &amp; Watch</h3>
+<article class="release"><h3>Living Galaxy Home &amp; Watch</h3>
 <div class="preview"><div>
 <p><strong>A sky that moves with you.</strong> A galaxy turns behind your apps. Tilt the phone to shift the stars or touch anywhere to send out ripples. It settles after a few seconds to save battery. The same sky follows you across pages and onto the Galaxy Alfie watch face.</p>
 <p><strong>Start in the bottom left.</strong> Open a desktop-style Start menu for apps, recents, search, looks and lock. An optional slim taskbar adds time and battery to the dock.</p>
@@ -292,21 +273,21 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color:var(
 <p><strong>Two quick choices.</strong> Turn on Alfie and make Ultimate your home screen from the first page, one tap each.</p></div>
 <div><img class="wide" loading="lazy" src="/ultimate/v3/galaxy-look.webp" width="1172" height="832" alt="Three views of the shifting purple and teal galaxy"><img class="wide" loading="lazy" src="/ultimate/v3/watch-galaxy.webp" width="1600" height="560" alt="Galaxy Alfie, orbit and liquid faces alongside the Save this moment watch app preview"></div>
 </div></article>
-<article class="release"><h3><span class="tag">3.58</span>Who Needs You &amp; Echo</h3>
+<article class="release"><h3>Who Needs You &amp; Echo</h3>
 <div class="preview"><div>
 <p><strong>“Sam (2) and Mia. The other 14 can wait.”</strong> Pick up your phone after a while and get a quick briefing on who needs you first. Nothing is hidden. Tap “Who needs me” on your watch for one buzz per person.</p>
-<p><strong>“Send that to Discord.”</strong> Or say “Make it smaller.” Ultimate will use whatever you just took, recorded, made or copied. It tells you what it thinks you mean and you press send.</p>
+<p><strong>“Send that to Discord.”</strong> Or say “Make it smaller.” Ultimate uses whatever you just took, recorded, made or copied. It tells you what it thinks you mean and you press send.</p>
 <p><strong>Echo gets a new look.</strong> One living picture, with a dial in the air.</p></div>
 <img loading="lazy" src="/ultimate/v3/shade.webp" width="633" height="1404" alt="Notification shade preview with three messages waiting, including messages from Sam and Mia">
 </div></article>
 </section>
 <section id="get">
-<div class="label">v3.55.0 · Released</div><h2>Choose your edition.</h2>
+<div class="label">{{tag}} · Released</div><h2>Choose your edition.</h2>
 <p>Android 10 or newer for phones · Wear OS for watches</p>
 <div class="editions">
-<article class="panel"><h3>Ultimate</h3><p>Local tools for media, recording and storage. The offline edition has no Internet permission at all.</p><a class="btn" href="https://github.com/mosrvs2025/ultimate-android/releases/download/v3.55.0/Ultimate-3.55.0.apk"><svg><use href="#download"/></svg>Download Ultimate</a></article>
-<article class="panel"><h3>Ultimate+</h3><p>The full toolkit, including SSH, SFTP and network tools. Look for Ultimate-Plus in the file name.</p><a class="btn primary" href="https://github.com/mosrvs2025/ultimate-android/releases/download/v3.55.0/Ultimate-Plus-3.55.0.apk"><svg><use href="#download"/></svg>Download Ultimate+</a></article>
-<article class="panel"><h3>Ultimate-Plus-Watch</h3><p>The Wear OS companion for waving at Alfie and saving moments from your wrist.</p><a class="btn" href="https://github.com/mosrvs2025/ultimate-android/releases/download/v3.55.0/Ultimate-Plus-Watch-3.55.0.apk"><svg><use href="#download"/></svg>Download Watch APK</a></article>
+<article class="panel"><h3>Ultimate</h3><p>Local tools for media, recording and storage. The offline edition has no Internet permission at all.</p><a class="btn" href="{{offline}}"><svg><use href="#download"/></svg>Download Ultimate</a></article>
+<article class="panel"><h3>Ultimate+</h3><p>The full toolkit, including SSH, SFTP and network tools. Look for Ultimate-Plus in the file name.</p><a class="btn primary" href="{{plus}}"><svg><use href="#download"/></svg>Download Ultimate+</a></article>
+<article class="panel"><h3>Ultimate-Plus-Watch</h3><p>The Wear OS companion for waving at Alfie and saving moments from your wrist.</p><a class="btn" href="{{watch}}"><svg><use href="#download"/></svg>Download Watch APK</a></article>
 </div>
 <div class="panel split">
 <div><h3>Install on your phone</h3><ol><li>Download the phone APK you want from GitHub.</li><li>Open it in Downloads. If prompted, allow this browser or file manager to install unknown apps.</li><li>Tap Install, then Open. You can turn the install permission back off afterward.</li></ol>
