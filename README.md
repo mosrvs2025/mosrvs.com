@@ -31,4 +31,4 @@ The browser checks on load and every two minutes while visible. Shared caches ca
 
 Service destinations and voices live in `lib/bays.ts`. Direct collaboration and infrastructure inquiries to [Maurice’s contact page](https://mauricegarcia.com/connect).
 
-The standalone Ultimate+ tour lives in `public/ultimate/`. Next.js rewrites `/ultimate` to the HTML file and normalizes the trailing slash. Keep image URLs rooted at `/ultimate/` in both the initial markup and the slide list.
+The Ultimate+ tour lives in `app/ultimate/` and is served at `/ultimate`. It reads the latest complete Ultimate Android release from GitHub and revalidates every 10 minutes, falling back to the last good release or a committed snapshot. Keep image URLs rooted at `/ultimate/`.
